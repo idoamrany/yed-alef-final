@@ -129,8 +129,6 @@ while not finish:
 
 
 
-
-
     #render
 
     if are_you_winning_son  == 1:
